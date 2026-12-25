@@ -279,10 +279,10 @@ export function ScrollVideoBackground({ onProgressFrame, routeKey }: ScrollVideo
     <div
       data-video-bg-mode={videoMode}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#050A0E]"
+      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-gradient-to-b from-[#000E0D] via-[#031215] to-[#051A1F] md:bg-none md:bg-[#050A0E]"
     >
       {/* Matching poster always underneath for zero flash & reduced-motion/error fallback */}
-      <picture className="absolute inset-0 h-full w-full">
+      <picture className="ql-mobile-video-mask absolute inset-x-0 top-1/2 h-[68svh] w-full -translate-y-1/2 md:inset-0 md:top-0 md:h-full md:translate-y-0">
         <source srcSet="/media/padlock-poster.webp" type="image/webp" />
         <img
           src="/media/padlock-poster.jpg"
@@ -290,7 +290,7 @@ export function ScrollVideoBackground({ onProgressFrame, routeKey }: ScrollVideo
           width={1280}
           height={720}
           decoding="sync"
-          className="h-full w-full object-cover object-[82%_48%] md:object-[76%_50%]"
+          className="h-full w-full object-cover object-[90%_48%] md:object-[76%_50%]"
         />
       </picture>
 
@@ -307,18 +307,18 @@ export function ScrollVideoBackground({ onProgressFrame, routeKey }: ScrollVideo
           disablePictureInPicture
           disableRemotePlayback
           tabIndex={-1}
-          className={`absolute inset-0 h-full w-full object-cover object-[82%_48%] transition-opacity duration-500 md:object-[76%_50%] ${
+          className={`ql-mobile-video-mask absolute inset-x-0 top-1/2 h-[68svh] w-full -translate-y-1/2 object-cover object-[90%_48%] transition-opacity duration-500 md:inset-0 md:top-0 md:h-full md:translate-y-0 md:object-[76%_50%] ${
             videoReady ? 'opacity-100' : 'opacity-0'
           }`}
         />
       )}
 
-      {/* Subtle ambient metallic highlight pulse */}
-      <div className="ql-ambient-glow absolute inset-0 bg-[radial-gradient(circle_at_76%_56%,rgba(170,199,255,0.16),transparent_44%)]" />
+      {/* Subtle ambient metallic highlight pulse (desktop only to keep low-end mobile crisp & fast) */}
+      <div className="ql-ambient-glow absolute inset-0 hidden bg-[radial-gradient(circle_at_76%_56%,rgba(170,199,255,0.16),transparent_44%)] md:block" />
 
-      {/* Readability overlay: dark enough for crisp copy while keeping the padlock vivid behind all sections */}
-      <div className="absolute inset-0 bg-[#050A0E]/54 md:bg-transparent md:bg-gradient-to-r md:from-[#050A0E]/76 md:via-[#050A0E]/42 md:to-[#050A0E]/22" />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#050A0E]/35 via-transparent to-[#050A0E]/55" />
+      {/* Light mobile tint so the metallic padlock stays bright; desktop overlay unchanged */}
+      <div className="absolute inset-0 bg-[#030A0E]/20 md:bg-transparent md:bg-gradient-to-r md:from-[#050A0E]/76 md:via-[#050A0E]/42 md:to-[#050A0E]/22" />
+      <div className="absolute inset-0 hidden md:block md:bg-gradient-to-b md:from-[#050A0E]/35 md:via-transparent md:to-[#050A0E]/55" />
     </div>
   );
 }

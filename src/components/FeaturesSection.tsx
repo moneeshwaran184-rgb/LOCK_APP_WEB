@@ -44,10 +44,10 @@ export function FeaturesSection() {
   return (
     <section
       id="features"
-      className="border-t border-white/10 bg-[#050A0E]/28 py-16 sm:py-24"
+      className="border-t border-white/10 bg-transparent py-16 sm:py-24 md:bg-[#050A0E]/28"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl drop-shadow-[0_1px_12px_rgba(0,0,0,0.8)] md:drop-shadow-none">
           <h2 className="text-3xl font-bold tracking-tight text-[#E2E2E9] sm:text-4xl">
             Features
           </h2>
@@ -60,7 +60,7 @@ export function FeaturesSection() {
           {FEATURES.map(({ title, description, icon: Icon }) => (
             <article
               key={title}
-              className="rounded-2xl border border-white/12 bg-[#11161D]/55 p-6 backdrop-blur-sm transition-colors hover:border-[#AAC7FF]/35 hover:bg-[#151C26]/65"
+              className="rounded-2xl border border-white/12 bg-[#0A1116]/38 p-6 transition-colors hover:border-[#AAC7FF]/35 hover:bg-[#151C26]/58 md:bg-[#11161D]/55 md:backdrop-blur-sm md:hover:bg-[#151C26]/65"
             >
               <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#284777]/60 text-[#AAC7FF]">
                 <Icon className="h-5 w-5" aria-hidden="true" />

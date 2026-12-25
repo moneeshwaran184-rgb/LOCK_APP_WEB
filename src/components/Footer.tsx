@@ -14,7 +14,7 @@ export function Footer({
   onNavigateSection,
 }: FooterProps) {
   return (
-    <footer className="border-t border-white/10 bg-[#050A0E]/55 backdrop-blur-md">
+    <footer className="border-t border-white/10 bg-[#040B0E]/25 md:bg-[#050A0E]/55 md:backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <div className="flex items-center gap-2.5">
           <ShieldLogo className="h-6 w-6 shrink-0" />

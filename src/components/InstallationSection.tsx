@@ -40,10 +40,10 @@ export function InstallationSection() {
   return (
     <section
       id="installation"
-      className="border-t border-white/10 bg-[#050A0E]/28 py-16 sm:py-24"
+      className="border-t border-white/10 bg-transparent py-16 sm:py-24 md:bg-[#050A0E]/28"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl drop-shadow-[0_1px_12px_rgba(0,0,0,0.8)] md:drop-shadow-none">
           <h2 className="text-3xl font-bold tracking-tight text-[#E2E2E9] sm:text-4xl">
             Installation guide
           </h2>
@@ -56,7 +56,7 @@ export function InstallationSection() {
           {STEPS.map(({ step, title, detail }) => (
             <li
               key={step}
-              className="flex flex-col rounded-2xl border border-white/12 bg-[#11161D]/55 p-6 backdrop-blur-sm"
+              className="flex flex-col rounded-2xl border border-white/12 bg-[#0A1116]/38 p-6 md:bg-[#11161D]/55 md:backdrop-blur-sm"
             >
               <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#284777] text-sm font-semibold text-[#D6E3FF]">
                 {step}
@@ -67,7 +67,7 @@ export function InstallationSection() {
           ))}
         </ol>
 
-        <div className="mt-8 flex items-start gap-3 rounded-2xl border border-white/12 bg-[#11161D]/60 p-5 backdrop-blur-md sm:p-6">
+        <div className="mt-8 flex items-start gap-3 rounded-2xl border border-white/12 bg-[#0A1116]/46 p-5 sm:p-6 md:bg-[#11161D]/60 md:backdrop-blur-md">
           <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#AAC7FF]" aria-hidden="true" />
           <div className="space-y-2 text-sm leading-relaxed text-[#C4C6D0]">
             <p className="font-semibold text-[#E2E2E9]">

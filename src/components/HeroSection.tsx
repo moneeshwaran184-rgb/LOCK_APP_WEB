@@ -27,8 +27,8 @@ export function HeroSection({
       className="relative flex min-h-[calc(100svh-4rem)] w-full items-center"
     >
       <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <div className="ql-fade-in max-w-xl">
-          <p className="mb-3.5 text-sm font-medium tracking-wide text-[#AAC7FF]">
+        <div className="ql-fade-in max-w-xl drop-shadow-[0_1px_12px_rgba(0,0,0,0.9)] md:drop-shadow-none">
+          <p className="mb-3.5 text-sm font-semibold tracking-wide text-[#BFD5FF] md:font-medium md:text-[#AAC7FF]">
             QuietLock for Android
           </p>
           <h1 className="text-4xl font-bold tracking-tight text-[#E2E2E9] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
@@ -53,7 +53,7 @@ export function HeroSection({
               <button
                 type="button"
                 onClick={onJumpToDownload}
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/20 bg-[#11161D]/75 px-6 py-3 text-base font-semibold text-[#E2E2E9] backdrop-blur-sm transition-colors hover:bg-[#1E2530]/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AAC7FF]"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/20 bg-[#11161D]/62 px-6 py-3 text-base font-semibold text-[#E2E2E9] transition-colors hover:bg-[#1E2530]/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AAC7FF] md:bg-[#11161D]/75 md:backdrop-blur-sm"
               >
                 <AlertCircle className="h-5 w-5" aria-hidden="true" />
                 {releaseState.status === 'loading' ? 'Checking release…' : 'Download Unavailable'}
@@ -63,7 +63,7 @@ export function HeroSection({
             <button
               type="button"
               onClick={onViewFeatures}
-              className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-white/22 bg-[#0D1218]/45 px-6 py-3 text-base font-semibold text-[#E2E2E9] backdrop-blur-sm transition-colors hover:border-[#AAC7FF]/60 hover:bg-[#161E29]/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AAC7FF]"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-white/24 bg-[#0D1218]/44 px-6 py-3 text-base font-semibold text-[#E2E2E9] transition-colors hover:border-[#AAC7FF]/60 hover:bg-[#161E29]/75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AAC7FF] md:border-white/22 md:bg-[#0D1218]/45 md:backdrop-blur-sm"
             >
               View Features
             </button>

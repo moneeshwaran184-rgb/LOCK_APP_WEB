@@ -31,7 +31,7 @@ export function Navbar({
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#090D12]/65 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#040B0E]/92 md:bg-[#090D12]/65 md:backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#top"
@@ -78,7 +78,7 @@ export function Navbar({
         <nav
           id="mobile-nav"
           aria-label="Mobile navigation"
-          className="border-t border-white/10 bg-[#090D12]/90 px-4 py-3 backdrop-blur-md md:hidden"
+          className="border-t border-white/10 bg-[#040B0E]/88 px-4 py-3 md:hidden"
         >
           <div className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => (

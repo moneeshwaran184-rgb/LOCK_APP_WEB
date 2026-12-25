@@ -25,9 +25,9 @@ export function DownloadSection({ releaseState, packageName }: DownloadSectionPr
   };
 
   return (
-    <section id="download" className="border-t border-white/10 bg-[#050A0E]/24 py-16 sm:py-24">
+    <section id="download" className="border-t border-white/10 bg-transparent py-16 sm:py-24 md:bg-[#050A0E]/24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl drop-shadow-[0_1px_12px_rgba(0,0,0,0.8)] md:drop-shadow-none">
           <h2 className="text-3xl font-bold tracking-tight text-[#E2E2E9] sm:text-4xl">
             Download QuietLock
           </h2>
@@ -37,7 +37,7 @@ export function DownloadSection({ releaseState, packageName }: DownloadSectionPr
           </p>
         </div>
 
-        <div className="mt-10 rounded-2xl border border-white/12 bg-[#11161D]/62 p-6 backdrop-blur-md sm:p-8">
+        <div className="mt-10 rounded-2xl border border-white/12 bg-[#0A1116]/48 p-6 sm:p-8 md:bg-[#11161D]/62 md:backdrop-blur-md">
           {releaseState.status === 'loading' && (
             <p className="text-sm text-[#C4C6D0]">Loading release metadata…</p>
           )}
@@ -193,7 +193,7 @@ export function DownloadSection({ releaseState, packageName }: DownloadSectionPr
                 </div>
               )}
 
-              <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-white/10 bg-[#090D12]/60 p-4 text-xs leading-relaxed text-[#C4C6D0]">
+              <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-white/10 bg-[#070D11]/46 p-4 text-xs leading-relaxed text-[#C4C6D0] md:bg-[#090D12]/60">
                 <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#AAC7FF]" aria-hidden="true" />
                 <p>
                   Only release-signed APKs are published here — never debug builds. Verify the

@@ -20,11 +20,11 @@ export function AppPreviewSection() {
   return (
     <section
       id="preview"
-      className="border-t border-white/10 bg-[#050A0E]/20 py-16 sm:py-24"
+      className="border-t border-white/10 bg-transparent py-16 sm:py-24 md:bg-[#050A0E]/20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-6">
+          <div className="drop-shadow-[0_1px_12px_rgba(0,0,0,0.8)] md:drop-shadow-none lg:col-span-6">
             <p className="text-sm font-medium tracking-wide text-[#AAC7FF]">Lock screen</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#E2E2E9] sm:text-4xl">
               Built for quick, quiet unlocking

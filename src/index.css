@@ -81,3 +81,22 @@
 .ql-phone-screen {
   container-type: inline-size;
 }
+
+@media (max-width: 767px) {
+  .ql-mobile-video-mask {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 12%,
+      #000 88%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 12%,
+      #000 88%,
+      transparent 100%
+    );
+  }
+}

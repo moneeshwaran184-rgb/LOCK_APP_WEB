@@ -8,7 +8,7 @@ interface PrivacyPageProps {
 export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-      <div className="rounded-2xl border border-white/12 bg-[#0D1218]/72 p-6 backdrop-blur-md sm:p-10">
+      <div className="rounded-2xl border border-white/12 bg-[#0A1116]/58 p-6 sm:p-10 md:bg-[#0D1218]/72 md:backdrop-blur-md">
       <button
         type="button"
         onClick={onBack}

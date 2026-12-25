@@ -39,9 +39,9 @@ const PRIVACY_ITEMS = [
 
 export function PrivacySection({ onOpenPrivacyPage }: PrivacySectionProps) {
   return (
-    <section id="privacy" className="border-t border-white/10 bg-[#050A0E]/28 py-16 sm:py-24">
+    <section id="privacy" className="border-t border-white/10 bg-transparent py-16 sm:py-24 md:bg-[#050A0E]/28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-4 drop-shadow-[0_1px_12px_rgba(0,0,0,0.8)] sm:flex-row sm:items-end sm:justify-between md:drop-shadow-none">
           <div className="max-w-2xl">
             <h2 className="text-3xl font-bold tracking-tight text-[#E2E2E9] sm:text-4xl">
               Privacy &amp; data handling
@@ -68,7 +68,7 @@ export function PrivacySection({ onOpenPrivacyPage }: PrivacySectionProps) {
           {PRIVACY_ITEMS.map(({ icon: Icon, title, body }) => (
             <article
               key={title}
-              className="rounded-2xl border border-white/12 bg-[#11161D]/55 p-6 backdrop-blur-sm"
+              className="rounded-2xl border border-white/12 bg-[#0A1116]/38 p-6 md:bg-[#11161D]/55 md:backdrop-blur-sm"
             >
               <div className="flex items-center gap-3">
                 <Icon className="h-5 w-5 shrink-0 text-[#AAC7FF]" aria-hidden="true" />
