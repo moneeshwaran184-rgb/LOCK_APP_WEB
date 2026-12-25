@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ql-bg: #111318;
+  --color-ql-bg-deep: #0c0e13;
+  --color-ql-surface-low: #191c20;
+  --color-ql-surface: #1d2024;
+  --color-ql-surface-high: #282a2f;
+  --color-ql-outline: #44474e;
+  --color-ql-text: #e2e2e9;
+  --color-ql-muted: #c4c6d0;
+  --color-ql-subtle: #969ba6;
+  --color-ql-accent: #aac7ff;
+  --color-ql-accent-hover: #bfd5ff;
+  --color-ql-on-accent: #0a305f;
+  --color-ql-accent-container: #284777;
+  --color-ql-on-container: #d6e3ff;
+  --color-ql-brand: #415f91;
+  --color-ql-error: #ffb4ab;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #050a0e;
+    color: #e2e2e9;
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.ql-fade-in {
+  animation: qlFadeIn 280ms ease-out both;
+}
+
+@keyframes qlFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ql-ambient-glow {
+  animation: qlAmbientPulse 7s ease-in-out infinite;
+}
+
+@keyframes qlAmbientPulse {
+  0%,
+  100% {
+    opacity: 0.22;
+  }
+  50% {
+    opacity: 0.36;
+  }
+}
+
+.ql-phone-screen {
+  container-type: inline-size;
+}
