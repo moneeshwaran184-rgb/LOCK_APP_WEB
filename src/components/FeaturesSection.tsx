@@ -30,7 +30,7 @@ const FEATURES = [
   },
   {
     title: 'Offline Support',
-    description: 'Use QuietLock without an internet connection.',
+    description: 'Unlock offline after verifying your recovery email. Forgotten PIN resets require internet.',
     icon: WifiOff,
   },
   {

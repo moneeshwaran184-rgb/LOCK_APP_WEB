@@ -15,18 +15,18 @@ const STEPS = [
   {
     step: 3,
     title: 'Install QuietLock',
-    detail: 'Confirm the installation prompt. Updating over an older signed release preserves your PIN, locked apps, and settings.',
+    detail: 'Version 1.5 users can update directly. The original website version 1.0 used a different signing key and requires a fresh installation. Uninstalling clears all QuietLock settings.',
   },
   {
     step: 4,
-    title: 'Open QuietLock and create a private PIN',
-    detail: 'Choose a 4–6 digit PIN and confirm it. You can optionally enable fingerprint unlock later in Settings.',
+    title: 'Verify your email and set a PIN',
+    detail: 'New users verify their email before creating a 4–6 digit PIN. Existing users enter their PIN first. Choose an inbox you can access even if you forget your PIN.',
   },
   {
     step: 5,
-    title: 'Enable app monitoring in Accessibility settings',
+    title: 'Allow app monitoring',
     detail:
-      'Read the in-app monitoring disclosure, tap Agree and open settings, and turn on QuietLock under Accessibility.',
+      'Tap Set up, read the disclosure and grant Usage Access. Return to QuietLock and repeat setup for Display over other apps.',
   },
   {
     step: 6,
@@ -71,13 +71,10 @@ export function InstallationSection() {
           <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#AAC7FF]" aria-hidden="true" />
           <div className="space-y-2 text-sm leading-relaxed text-[#C4C6D0]">
             <p className="font-semibold text-[#E2E2E9]">
-              About Android security prompts and restricted settings
+              Before granting access
             </p>
             <p>
-              For apps installed outside Google Play, Android may display security warnings and
-              restricted-settings controls before allowing Accessibility access. On Android 13 and
-              newer, open QuietLock’s App info screen, review the restricted settings option if
-              shown, and decide whether to allow it before returning to Accessibility settings.
+              Usage Access detects app changes. Display over other apps lets QuietLock cover a protected app while the PIN screen opens. Review both permissions in Android settings.
             </p>
             <p className="text-[#E2E2E9]">Keep Google Play Protect enabled.</p>
           </div>

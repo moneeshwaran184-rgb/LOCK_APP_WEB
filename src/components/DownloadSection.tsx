@@ -32,8 +32,7 @@ export function DownloadSection({ releaseState, packageName }: DownloadSectionPr
             Download QuietLock
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#C4C6D0]">
-            Direct download for the signed release APK. Your installed version continues working
-            offline even if you skip future updates.
+            Email verification is required during setup. The original website release (1.0) used a different signing key. A fresh install clears local app settings and protection.
           </p>
         </div>
 

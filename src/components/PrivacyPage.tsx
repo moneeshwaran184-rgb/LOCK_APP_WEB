@@ -23,16 +23,16 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
       </h1>
       <p className="mt-3 text-sm text-[#969BA6]">
         Package: <code className="font-mono text-[#C4C6D0]">{packageName}</code> · Last reviewed
-        December 25, 2026
+        December 26, 2026
       </p>
 
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#C4C6D0] sm:text-base">
         <section>
-          <h2 className="text-xl font-semibold text-[#E2E2E9]">1. No account, ads, or analytics</h2>
+          <h2 className="text-xl font-semibold text-[#E2E2E9]">1. Email verification</h2>
           <p className="mt-2">
-            QuietLock does not require an account, does not display advertisements, and does not
-            include analytics, crash-reporting, or tracking SDKs. QuietLock does not collect or
-            sell personal information.
+            QuietLock requires a verified recovery email. Google Apps Script processes the address
+            and one-time code for enrollment and forgotten PIN resets. QuietLock stores the address
+            encrypted on your phone. The app contains no ads or analytics SDKs.
           </p>
         </section>
 
@@ -46,9 +46,9 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
             cooldown that grows up to 10 minutes.
           </p>
           <p className="mt-2">
-            There is no remote PIN recovery service. If you forget your PIN and do not have
-            fingerprint unlock enabled, clearing QuietLock’s storage in Android settings resets the
-            PIN and clears your locked app selections.
+            To change a known PIN, verify the current PIN offline. For a forgotten PIN, request a
+            code at the original address. Codes expire in ten minutes or after five incorrect attempts.
+            The PIN and the protected app list stay on your phone.
           </p>
         </section>
 
@@ -56,7 +56,7 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
           <h2 className="text-xl font-semibold text-[#E2E2E9]">3. Local storage and backups</h2>
           <p className="mt-2">
             Locked package names, relock delay, appearance theme, biometric preference, cooldown
-            timestamps, and optional update preferences are stored locally in Android private
+            timestamps, and the encrypted recovery address are stored locally in Android private
             SharedPreferences (<code className="font-mono text-[#E2E2E9]">MODE_PRIVATE</code>). Cloud
             backup and device-transfer extraction are disabled in the manifest (
             <code className="font-mono text-[#E2E2E9]">allowBackup=&quot;false&quot;</code> and{' '}
@@ -81,40 +81,22 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-[#E2E2E9]">5. Accessibility permission</h2>
+          <h2 className="text-xl font-semibold text-[#E2E2E9]">5. Usage Access and overlays</h2>
           <p className="mt-2">
-            QuietLock declares an Accessibility service restricted to{' '}
-            <code className="font-mono text-[#E2E2E9]">typeWindowStateChanged</code> events with{' '}
-            <code className="font-mono text-[#E2E2E9]">canRetrieveWindowContent=&quot;false&quot;</code>.
-            It uses the foreground package name strictly on-device to decide whether to open its
-            unlock screen. It does not read text, notifications, passwords, or on-screen content.
-            Android Settings, SystemUI, launchers, QuietLock itself, and the default dialer are
-            excluded from app locking. You can revoke Accessibility permission at any time in
-            Android settings.
+            QuietLock checks Android usage events locally to identify the foreground app and uses
+            Display over other apps to cover protected apps. It does not read screen contents.
+            You can revoke these permissions in Android settings.
           </p>
         </section>
-
         <section>
-          <h2 className="text-xl font-semibold text-[#E2E2E9]">
-            6. Offline use and optional update checks
-          </h2>
+          <h2 className="text-xl font-semibold text-[#E2E2E9]">6. Offline use and optional registration records</h2>
           <p className="mt-2">
-            Core app locking requires no internet connection. The currently published{' '}
-            <code className="font-mono text-[#E2E2E9]">QuietLock-1.0.apk</code> release binary does
-            not declare the <code className="font-mono text-[#E2E2E9]">INTERNET</code> permission.
-          </p>
-          <p className="mt-2">
-            Updated source builds add{' '}
-            <code className="font-mono text-[#E2E2E9]">INTERNET</code> and{' '}
-            <code className="font-mono text-[#E2E2E9]">REQUEST_INSTALL_PACKAGES</code> strictly for
-            optional update checks against a single configurable HTTPS{' '}
-            <code className="font-mono text-[#E2E2E9]">version.json</code> file. Automatic checks
-            run only after you unlock QuietLock, at most once every 24 hours, and can be disabled
-            in Settings. No personal data, PINs, or locked app lists are transmitted in update
-            requests. Updates are never forced and never interrupt unlocking a protected app.
-            Downloaded APKs must match the declared SHA-256 checksum, package name, higher version
-            code, and installed release signing certificate before Android’s standard installer is
-            launched for your approval.
+            After setup, normal use works offline. Recovery requires an internet connection.
+            The script keeps temporary verification and rate-limit records using a keyed digest of
+            your email address. Google processes email delivery. If you opt in, the app owner also
+            stores your verified email, first and latest verification dates, and registration count
+            in a private spreadsheet. Clearing app storage removes local protection and the email
+            binding but does not erase that optional spreadsheet entry.
           </p>
         </section>
 
@@ -122,9 +104,9 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
           <h2 className="text-xl font-semibold text-[#E2E2E9]">7. Protection boundaries</h2>
           <p className="mt-2">
             QuietLock is a supplemental privacy gate, not OS-level app isolation. A protected app
-            may flash briefly before Android delivers its window event. Notifications, recent-app
+            may flash briefly before Android reports the switch. Notifications, recent-app
             previews, widgets, split screen, and picture-in-picture are not blocked. Force stop,
-            safe mode, uninstalling, clearing storage, or revoking Accessibility stops protection.
+            safe mode, uninstalling, clearing storage, or revoking special access stops protection.
             Always keep Android’s own screen lock enabled.
           </p>
         </section>

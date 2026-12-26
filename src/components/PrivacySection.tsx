@@ -8,12 +8,12 @@ const PRIVACY_ITEMS = [
   {
     icon: Lock,
     title: 'PIN protection',
-    body: '4–6 digit PINs are hashed with salted PBKDF2-HMAC-SHA256 (210,000 iterations) and the verifier is encrypted using an Android Keystore AES-GCM key. Five failed attempts trigger a persisted cooldown growing up to ten minutes. There is no cloud PIN recovery.',
+    body: '4–6 digit PINs are hashed with salted PBKDF2-HMAC-SHA256 (210,000 iterations) and the verifier is encrypted using an Android Keystore AES-GCM key. Five failed attempts trigger a persisted cooldown growing up to ten minutes. Your PIN stays on your device.',
   },
   {
     icon: Database,
     title: 'Local app settings',
-    body: 'Locked app selections, relock timing, theme choice, biometric toggle, and update preferences stay on your phone in private app storage. Android cloud backup and device-transfer extraction are disabled.',
+    body: 'Locked app selections, relock timing, theme choice, and biometric preferences stay on your phone in private app storage. Android cloud backup and device-transfer extraction are disabled.',
   },
   {
     icon: Fingerprint,
@@ -22,8 +22,8 @@ const PRIVACY_ITEMS = [
   },
   {
     icon: EyeOff,
-    title: 'Accessibility permission',
-    body: 'QuietLock listens only for window-state change events with screen-content retrieval disabled. It does not read messages, passwords, or screen contents, and events are never sent off the device.',
+    title: 'Usage Access and overlays',
+    body: 'QuietLock detects app changes locally and displays a cover while the keypad opens. It does not read messages, passwords, or screen contents, and events are never sent off the device.',
   },
   {
     icon: WifiOff,
@@ -32,8 +32,8 @@ const PRIVACY_ITEMS = [
   },
   {
     icon: RefreshCw,
-    title: 'Optional update checks',
-    body: 'The v1.0 release APK on this page has no INTERNET permission. Updated source builds add optional HTTPS update checks at most once every 24 hours after unlock, with a Settings toggle, a Later button, and SHA-256 plus certificate verification.',
+    title: 'Email recovery',
+    body: 'Google Apps Script sends codes for setup and forgotten PIN resets. You can optionally share your verified email and registration dates with the app owner in a private spreadsheet.',
   },
 ];
 
@@ -47,8 +47,7 @@ export function PrivacySection({ onOpenPrivacyPage }: PrivacySectionProps) {
               Privacy &amp; data handling
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#C4C6D0]">
-              Based directly on the QuietLock Android source code. No data collection, no ads, and
-              full control over optional updates.
+              Your app selections stay on your phone. See when QuietLock uses your email and what you can choose to share.
             </p>
           </div>
           <a

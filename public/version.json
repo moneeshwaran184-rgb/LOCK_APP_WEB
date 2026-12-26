@@ -1,13 +1,22 @@
 {
-  "versionName": "1.0",
-  "versionCode": 1,
-  "apkUrl": "/downloads/QuietLock-1.0.apk",
-  "sha256": "5ecc30310567fddeaf3cb1f2fe4b799a2a40d8bf1c3bf0a1c1d42b46e17a1038",
-  "sizeBytes": 2658566,
+  "versionName": "1.6.1",
+  "versionCode": 8,
+  "apkUrl": "/downloads/QuietLock-1.6.1.apk",
+  "sha256": "3a84f9cf5262fb45de994f8a0454c676ad3b79f04f6fd47bb8b5bb1c07adcc99",
+  "sizeBytes": 2742616,
   "minAndroid": "Android 8.0+ (API 26)",
-  "releaseDate": "2026-12-25",
-  "releaseNotes": "Initial signed release of QuietLock with PBKDF2-HMAC-SHA256 PIN verification, optional strong fingerprint unlock, automatic relocking, and local Accessibility-based app monitoring.",
+  "releaseDate": "2026-12-26",
+  "releaseNotes": "Verify your recovery email once, then unlock offline. Reset a forgotten PIN by email. Settings now has bolder headings, distinct icons and highlighted controls for PIN length, relock timing and appearance.",
   "available": true,
-  "signerCertSha256": "3ad5fdda9f1eb488f5fcbc0e6c04037abe83944cbf4f3a89113b8b2b28c0d3d8",
-  "previousReleases": []
+  "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
+  "previousReleases": [
+    {
+      "versionName": "1.6",
+      "versionCode": 7,
+      "apkUrl": "/downloads/QuietLock-1.6.apk",
+      "sha256": "f9ed00c7a942772abd0c343bfb7d00c1b9c71446c98f7f752406c82f39b740d1",
+      "sizeBytes": 2738184,
+      "releaseDate": "2026-12-26"
+    }
+  ]
 }

@@ -35,8 +35,7 @@ export function HeroSection({
             Protect your apps with QuietLock
           </h1>
           <p className="mt-5 max-w-lg text-base leading-relaxed text-[#D0D3DD] sm:text-lg">
-            Lock selected Android apps with a PIN or optional fingerprint authentication. Simple,
-            lightweight and available offline.
+            Lock selected Android apps with a PIN or optional fingerprint authentication. Verify your email once, then unlock offline.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -47,7 +46,7 @@ export function HeroSection({
                 className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#AAC7FF] px-6 py-3 text-base font-semibold text-[#0A305F] transition-colors hover:bg-[#BFD5FF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AAC7FF]"
               >
                 <Download className="h-5 w-5" aria-hidden="true" />
-                Download APK
+                Download APK {versionLabel}
               </a>
             ) : (
               <button
