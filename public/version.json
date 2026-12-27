@@ -1,15 +1,23 @@
 {
-  "versionName": "1.9",
-  "versionCode": 16,
-  "apkUrl": "/downloads/QuietLock-1.9.apk",
-  "sha256": "70a1ac3a0be1660f4f52b4ea6a81222419aaf61f902a355bbd1d659a30facbcf",
+  "versionName": "1.9.1",
+  "versionCode": 18,
+  "apkUrl": "/downloads/QuietLock-1.9.1.apk",
+  "sha256": "52d954e69f6011b36b33222c2891f6006483728664f5888a693f12eb25c32228",
   "sizeBytes": 2759056,
   "minAndroid": "Android 8.0+ (API 26)",
   "releaseDate": "2026-12-28",
-  "releaseNotes": "QuietLock now asks for your PIN whenever an app uninstall is attempted. Enter the correct PIN to reveal the system uninstall dialog for that uninstall; leave without entering the PIN and the uninstall is cancelled. App locking, recovery and updates are otherwise unchanged.",
+  "releaseNotes": "The system Settings app now appears in QuietLock's app list and can be selected and locked. Uninstall PIN protection and all existing app-locking, recovery and update features remain unchanged.",
   "available": true,
   "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
   "previousReleases": [
+    {
+      "versionName": "1.9",
+      "versionCode": 16,
+      "apkUrl": "/downloads/QuietLock-1.9.apk",
+      "sha256": "70a1ac3a0be1660f4f52b4ea6a81222419aaf61f902a355bbd1d659a30facbcf",
+      "sizeBytes": 2759056,
+      "releaseDate": "2026-12-28"
+    },
     {
       "versionName": "1.8",
       "versionCode": 11,
