@@ -1,15 +1,23 @@
 {
-  "versionName": "1.8",
-  "versionCode": 11,
-  "apkUrl": "/downloads/QuietLock-1.8.apk",
-  "sha256": "e6bee3ccf2c8f4da62ed63b6820140164a79131c4c3f11f47de5ab8896e0b1ef",
+  "versionName": "1.9",
+  "versionCode": 16,
+  "apkUrl": "/downloads/QuietLock-1.9.apk",
+  "sha256": "70a1ac3a0be1660f4f52b4ea6a81222419aaf61f902a355bbd1d659a30facbcf",
   "sizeBytes": 2759056,
   "minAndroid": "Android 8.0+ (API 26)",
-  "releaseDate": "2026-12-27",
-  "releaseNotes": "QuietLock now prepares monitoring during a restart and checks for apps you opened before monitoring resumed. Android can still delay startup. Settings explains which uninstall actions require verification.",
+  "releaseDate": "2026-12-28",
+  "releaseNotes": "QuietLock now asks for your PIN whenever an app uninstall is attempted. Enter the correct PIN to reveal the system uninstall dialog for that uninstall; leave without entering the PIN and the uninstall is cancelled. App locking, recovery and updates are otherwise unchanged.",
   "available": true,
   "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
   "previousReleases": [
+    {
+      "versionName": "1.8",
+      "versionCode": 11,
+      "apkUrl": "/downloads/QuietLock-1.8.apk",
+      "sha256": "e6bee3ccf2c8f4da62ed63b6820140164a79131c4c3f11f47de5ab8896e0b1ef",
+      "sizeBytes": 2759056,
+      "releaseDate": "2026-12-27"
+    },
     {
       "versionName": "1.7",
       "versionCode": 9,

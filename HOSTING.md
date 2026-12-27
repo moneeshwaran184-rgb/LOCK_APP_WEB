@@ -4,7 +4,7 @@ QuietLock's website and optional in-app update metadata are static files. Serve 
 
 ## Release URLs
 
-QuietLock 1.8 checks the site only when a user taps Check for updates. The default feed is https://lock-app-web-wheat.vercel.app/version.json. Keep the APK on the same HTTPS host and use a root-relative path such as /downloads/QuietLock-1.8.apk. Publish the APK and matching metadata together. Increment versionCode for each release.
+QuietLock 1.9 checks the site only when a user taps Check for updates. The default feed is https://lock-app-web-wheat.vercel.app/version.json. Keep the APK on the same HTTPS host and use a root-relative path such as /downloads/QuietLock-1.9.apk. Publish the APK and matching metadata together. Increment versionCode for each release.
 
 ## Recommended caching headers
 
