@@ -4,7 +4,7 @@ import {
   Fingerprint,
   RotateCcw,
   WifiOff,
-  Feather,
+  Download,
 } from 'lucide-react';
 
 const FEATURES = [
@@ -25,7 +25,7 @@ const FEATURES = [
   },
   {
     title: 'Automatic Relocking',
-    description: 'Protect apps again after leaving them or turning the screen off.',
+    description: 'Relock on exit or screen off. Enabled monitoring resumes after a restart and your first phone unlock.',
     icon: RotateCcw,
   },
   {
@@ -34,9 +34,9 @@ const FEATURES = [
     icon: WifiOff,
   },
   {
-    title: 'Lightweight Design',
-    description: 'Designed for smooth use on Android phones, including lower-end devices.',
-    icon: Feather,
+    title: 'Optional updates',
+    description: 'Choose Check for updates in Settings. Download the new APK or tap Not now to keep your current version.',
+    icon: Download,
   },
 ];
 

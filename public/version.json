@@ -1,15 +1,23 @@
 {
-  "versionName": "1.6.1",
-  "versionCode": 8,
-  "apkUrl": "/downloads/QuietLock-1.6.1.apk",
-  "sha256": "3a84f9cf5262fb45de994f8a0454c676ad3b79f04f6fd47bb8b5bb1c07adcc99",
-  "sizeBytes": 2742616,
+  "versionName": "1.7",
+  "versionCode": 9,
+  "apkUrl": "/downloads/QuietLock-1.7.apk",
+  "sha256": "1e10169315aa8f6010dcb1deeb8aff01b1dd52447ef8fe00e1120becc5124543",
+  "sizeBytes": 2742672,
   "minAndroid": "Android 8.0+ (API 26)",
-  "releaseDate": "2026-12-26",
-  "releaseNotes": "Verify your recovery email once, then unlock offline. Reset a forgotten PIN by email. Settings now has bolder headings, distinct icons and highlighted controls for PIN length, relock timing and appearance.",
+  "releaseDate": "2026-12-27",
+  "releaseNotes": "Check for updates only when you choose. Monitoring resumes after a restart and the first phone unlock. The in-app uninstall button requires your PIN and an email code.",
   "available": true,
   "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
   "previousReleases": [
+    {
+      "versionCode": 8,
+      "versionName": "1.6.1",
+      "apkUrl": "/downloads/QuietLock-1.6.1.apk",
+      "releaseDate": "2026-12-26",
+      "sizeBytes": 2742616,
+      "sha256": "3a84f9cf5262fb45de994f8a0454c676ad3b79f04f6fd47bb8b5bb1c07adcc99"
+    },
     {
       "versionName": "1.6",
       "versionCode": 7,

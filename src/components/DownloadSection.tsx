@@ -32,7 +32,7 @@ export function DownloadSection({ releaseState, packageName }: DownloadSectionPr
             Download QuietLock
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#C4C6D0]">
-            Email verification is required during setup. The original website release (1.0) used a different signing key. A fresh install clears local app settings and protection.
+            In version 1.7, open Settings → Check for updates whenever you want. You can skip any update. Email verification is required during setup. The original website release (1.0) used a different signing key. A fresh install clears local app settings and protection.
           </p>
         </div>
 

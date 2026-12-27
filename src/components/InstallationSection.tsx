@@ -15,7 +15,7 @@ const STEPS = [
   {
     step: 3,
     title: 'Install QuietLock',
-    detail: 'Version 1.5 users can update directly. The original website version 1.0 used a different signing key and requires a fresh installation. Uninstalling clears all QuietLock settings.',
+    detail: 'Users of versions 1.5 and 1.6.x can update directly. The original website version 1.0 used a different signing key and requires a fresh installation. Uninstalling clears all QuietLock settings.',
   },
   {
     step: 4,
@@ -32,7 +32,7 @@ const STEPS = [
     step: 6,
     title: 'Select the apps you want to protect',
     detail:
-      'Toggle the apps you want locked. You can search, sort locked apps first, and adjust the relock delay in Settings.',
+      'Select apps and choose your relock delay in Settings. Monitoring resumes after you restart and unlock your phone, subject to Android background restrictions.',
   },
 ];
 

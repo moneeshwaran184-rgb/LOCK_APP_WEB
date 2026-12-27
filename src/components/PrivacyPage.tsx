@@ -23,7 +23,7 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
       </h1>
       <p className="mt-3 text-sm text-[#969BA6]">
         Package: <code className="font-mono text-[#C4C6D0]">{packageName}</code> · Last reviewed
-        December 26, 2026
+        December 27, 2026
       </p>
 
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#C4C6D0] sm:text-base">
@@ -91,7 +91,7 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
         <section>
           <h2 className="text-xl font-semibold text-[#E2E2E9]">6. Offline use and optional registration records</h2>
           <p className="mt-2">
-            After setup, normal use works offline. Recovery requires an internet connection.
+            Everyday unlocking works offline. Recovery and the in-app uninstall option require an email code.
             The script keeps temporary verification and rate-limit records using a keyed digest of
             your email address. Google processes email delivery. If you opt in, the app owner also
             stores your verified email, first and latest verification dates, and registration count
@@ -107,7 +107,18 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
             may flash briefly before Android reports the switch. Notifications, recent-app
             previews, widgets, split screen, and picture-in-picture are not blocked. Force stop,
             safe mode, uninstalling, clearing storage, or revoking special access stops protection.
-            Always keep Android’s own screen lock enabled.
+            If monitoring was on, QuietLock tries to restart it after your first phone unlock following a reboot.
+            The in-app uninstall button requires a fresh PIN and an email code. Android can still
+            remove the app independently through system settings or the launcher.
+            Keep Android’s own screen lock enabled.
+          </p>
+        </section>
+        <section>
+          <h2 className="text-xl font-semibold text-[#E2E2E9]">8. Manual update checks</h2>
+          <p className="mt-2">
+            Only tapping Check for updates contacts the release site for version information.
+            The app compares versions locally. Your PIN, email and app selections stay out of that request.
+            Choose Download APK to open the download in your browser or Not now to keep using QuietLock.
           </p>
         </section>
       </div>

@@ -2,13 +2,9 @@
 
 QuietLock's website and optional in-app update metadata are static files. Serve them exclusively over **HTTPS** so both browser downloads and the Android app's strict HTTPS updater work reliably.
 
-## Important: set an absolute HTTPS `apkUrl` before going live
+## Release URLs
 
-In `public/version.json`, the local development copy uses `"/downloads/QuietLock-1.0.apk"` so it works in `vite dev` and `vite preview`. Before deploying for the Android app's in-app update checker, change `apkUrl` to your full HTTPS URL:
-
-```json
-"apkUrl": "https://your-domain.com/downloads/QuietLock-1.0.apk"
-```
+QuietLock 1.7 checks the site only when a user taps Check for updates. The default feed is https://lock-app-web-wheat.vercel.app/version.json. Keep the APK on the same HTTPS host and use a root-relative path such as /downloads/QuietLock-1.7.apk. Publish the APK and matching metadata together. Increment versionCode for each release.
 
 ## Recommended caching headers
 
