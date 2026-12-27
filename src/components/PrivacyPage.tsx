@@ -107,7 +107,7 @@ export function PrivacyPage({ onBack, packageName }: PrivacyPageProps) {
             may flash briefly before Android reports the switch. Notifications, recent-app
             previews, widgets, split screen, and picture-in-picture are not blocked. Force stop,
             safe mode, uninstalling, clearing storage, or revoking special access stops protection.
-            If monitoring was on, QuietLock tries to restart it after your first phone unlock following a reboot.
+            QuietLock stores the monitoring switch separately so it can prepare during a restart. It waits for the first Android unlock to read your selected apps and check recent app activity. Android can delay startup.
             The in-app uninstall button requires a fresh PIN and an email code. Android can still
             remove the app independently through system settings or the launcher.
             Keep Android’s own screen lock enabled.

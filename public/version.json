@@ -1,15 +1,23 @@
 {
-  "versionName": "1.7",
-  "versionCode": 9,
-  "apkUrl": "/downloads/QuietLock-1.7.apk",
-  "sha256": "1e10169315aa8f6010dcb1deeb8aff01b1dd52447ef8fe00e1120becc5124543",
-  "sizeBytes": 2742672,
+  "versionName": "1.8",
+  "versionCode": 11,
+  "apkUrl": "/downloads/QuietLock-1.8.apk",
+  "sha256": "e6bee3ccf2c8f4da62ed63b6820140164a79131c4c3f11f47de5ab8896e0b1ef",
+  "sizeBytes": 2759056,
   "minAndroid": "Android 8.0+ (API 26)",
   "releaseDate": "2026-12-27",
-  "releaseNotes": "Check for updates only when you choose. Monitoring resumes after a restart and the first phone unlock. The in-app uninstall button requires your PIN and an email code.",
+  "releaseNotes": "QuietLock now prepares monitoring during a restart and checks for apps you opened before monitoring resumed. Android can still delay startup. Settings explains which uninstall actions require verification.",
   "available": true,
   "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
   "previousReleases": [
+    {
+      "versionName": "1.7",
+      "versionCode": 9,
+      "apkUrl": "/downloads/QuietLock-1.7.apk",
+      "sha256": "1e10169315aa8f6010dcb1deeb8aff01b1dd52447ef8fe00e1120becc5124543",
+      "sizeBytes": 2742672,
+      "releaseDate": "2026-12-27"
+    },
     {
       "versionCode": 8,
       "versionName": "1.6.1",

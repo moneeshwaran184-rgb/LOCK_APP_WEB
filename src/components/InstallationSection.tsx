@@ -32,7 +32,7 @@ const STEPS = [
     step: 6,
     title: 'Select the apps you want to protect',
     detail:
-      'Select apps and choose your relock delay in Settings. Monitoring resumes after you restart and unlock your phone, subject to Android background restrictions.',
+      'Select apps and choose your relock delay in Settings. Android may delay monitoring after a restart. If protection has not resumed, open QuietLock and check App monitoring.',
   },
 ];
 

@@ -25,7 +25,7 @@ const FEATURES = [
   },
   {
     title: 'Automatic Relocking',
-    description: 'Relock on exit or screen off. Enabled monitoring resumes after a restart and your first phone unlock.',
+    description: 'Relock on exit or screen off. After a restart, QuietLock prepares to resume protection at your first phone unlock.',
     icon: RotateCcw,
   },
   {
