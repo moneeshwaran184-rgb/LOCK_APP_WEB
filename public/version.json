@@ -1,15 +1,23 @@
 {
-  "versionName": "1.9.1",
-  "versionCode": 18,
-  "apkUrl": "/downloads/QuietLock-1.9.1.apk",
-  "sha256": "52d954e69f6011b36b33222c2891f6006483728664f5888a693f12eb25c32228",
+  "versionName": "1.9.2",
+  "versionCode": 19,
+  "apkUrl": "/downloads/QuietLock-1.9.2.apk",
+  "sha256": "61edb4d1315be003d4669239960e6eeceb1dcbbcc3090124cb029fde721dd76c",
   "sizeBytes": 2759056,
   "minAndroid": "Android 8.0+ (API 26)",
-  "releaseDate": "2026-12-28",
-  "releaseNotes": "The system Settings app now appears in QuietLock's app list and can be selected and locked. Uninstall PIN protection and all existing app-locking, recovery and update features remain unchanged.",
+  "releaseDate": "2027-01-01",
+  "releaseNotes": "Locking the system Settings app now uses a full-screen PIN screen, so Settings is protected even though Android hides app overlays over it. All other app-locking, uninstall PIN protection, recovery and update features remain unchanged.",
   "available": true,
   "signerCertSha256": "ad2248a9f6c27fefe5df6c5a99072aaf0b76529340e4635ceadcfef32fc17ace",
   "previousReleases": [
+    {
+      "versionName": "1.9.1",
+      "versionCode": 18,
+      "apkUrl": "/downloads/QuietLock-1.9.1.apk",
+      "sha256": "52d954e69f6011b36b33222c2891f6006483728664f5888a693f12eb25c32228",
+      "sizeBytes": 2759056,
+      "releaseDate": "2026-12-28"
+    },
     {
       "versionName": "1.9",
       "versionCode": 16,
